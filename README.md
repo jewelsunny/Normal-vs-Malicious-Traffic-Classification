@@ -22,3 +22,8 @@ The correlation heat map illustrates the pairwise correlations between features.
 
 <img width="1242" height="746" alt="Picture1" src="https://github.com/user-attachments/assets/1ae5bba6-c7cd-47c8-875a-952ee8375f3b" />
 
+#### 2.3.2 Binary & Multi-class classification
+The binary classification visualization in supervised learning with the UNSW_NB15 dataset typically represents the separation boundary between two classes in a feature space and multi-class represents multiple classes. The two classifications are represented here as a pie chart, and the figure explains the datasets.
+
+<img width="657" height="289" alt="binary-multiclass" src="https://github.com/user-attachments/assets/9759c51a-0a74-4e26-a36a-685078e1591b" />
+
