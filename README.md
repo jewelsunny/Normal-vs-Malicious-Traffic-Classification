@@ -27,3 +27,9 @@ The binary classification visualization in supervised learning with the UNSW_NB1
 
 <img width="657" height="289" alt="binary-multiclass" src="https://github.com/user-attachments/assets/9759c51a-0a74-4e26-a36a-685078e1591b" />
 
+#### 2.4 Data preprocessing
+Data preprocessing in supervised learning involves preparing raw data for modelling by handling missing values, encoding categorical variables, scaling numerical features, and splitting the data into training and testing sets. It ensures the data is clean, structured, and suitable for training predictive models to achieve accurate classification or regression results.
+For data preprocessing, we have used the common techniques that can be applied:
+- Normalization - Common normalization techniques include Min-Max scaling or Z-score normalization. This ensures that features with larger scales do not dominate the learning process and ensures all features contribute equally to the learning process, improving model convergence and performance in supervised learning tasks.
+- Discretization - involves converting continuous variables into discrete intervals or bins. It simplifies complex data, reduces noise sensitivity, and enables categorical algorithms. 
+- Feature Selection - involves choosing a subset of relevant features from the original dataset. It reduces dimensionality, improves model performance, and mitigates overfitting.
