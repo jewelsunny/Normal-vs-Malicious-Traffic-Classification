@@ -10,3 +10,15 @@ There are two types of machine learning algorithms, and they are both implemente
 ## 2. Task 1: SUPERVISED LEARNING
 #### 2.1 DataSet
 The dataset we have taken here is UNSW_NB15. This set includes a standard set of raw network packets that should be trained and analyzed. UNSW_NB15 is a widely used cybersecurity dataset containing network traffic data, and the problem is building a robust intrusion detection model.
+
+#### 2.2 Problem analysis
+The goal is to develop a supervised learning model using the UNSW_NB15 dataset to effectively classify network traffic into categories, such as normal or malicious, based on relevant features.
+
+#### 2.3 Visualization
+Visualization is implemented to understand the data better and to diagrammatically represent the data and its relationships to understand its patterns and gain information or to detect any anomalies. We have used four techniques of visualization here.
+
+#### 2.3.1 Correlation HeatMap
+The correlation heat map illustrates the pairwise correlations between features. It helps identify relationships between variables, indicating potential predictors for the target variable. High correlations suggest strong linear relationships, aiding feature selection and model performance optimization in the classification task. The figure below demonstrates the heat map of the UNSW_NB15 dataset.
+
+<img width="1242" height="746" alt="Picture1" src="https://github.com/user-attachments/assets/1ae5bba6-c7cd-47c8-875a-952ee8375f3b" />
+
