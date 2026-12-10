@@ -8,7 +8,7 @@ Data mining is a process that involves machine learning, information mining, pat
 There are two types of machine learning algorithms, and they are both implemented in our project. They are supervised learning and unsupervised learning. Supervised learning involves training the model on a labeled dataset. The algorithm is set in such a way that it maps the input data to the corresponding output data. The main goal of this algorithm is to make accurate predictions on unseen data. Some of the implementations of supervised learning include image classification, speech recognition, handwriting recognition, and medical diagnosis. Unsupervised data deals with unlabeled data, meaning no predefined target labels. Clustering, anomaly detection, and dimensionality reduction are some tasks under unsupervised learning. Unsupervised learning is more subjective as it is unsure about the actual output that it takes the output of the trained model as it is. However, supervised learning is less subjective.
 
 ## 2. Task 1: SUPERVISED LEARNING
-#### 2.1 DataSet
+#### 2.1 Dataset
 The dataset we have taken here is UNSW_NB15. This set includes a standard set of raw network packets that should be trained and analyzed. UNSW_NB15 is a widely used cybersecurity dataset containing network traffic data, and the problem is building a robust intrusion detection model.
 
 #### 2.2 Problem analysis
@@ -85,5 +85,81 @@ Results:
 
 <img width="695" height="407" alt="supportvector1results" src="https://github.com/user-attachments/assets/b58f3a7d-5b11-4309-b30c-976c1ec33b5c" />
 
-#### 2.7 Conclusions
+#### 2.7 Conclusion
 After extensive training and adjustment of parameters using the UNSW_NB15 dataset, three machine learning algorithms—Decision Tree, Random Forest, and SVM have shown significant promise in detecting network intrusions. Among them, SVM, with its carefully tuned parameters, achieved the highest accuracy. Random Forest came in second, while Decision Tree, with its straightforward interpretability, still delivered satisfactory results.
+
+## 3. Task 2: UNSUPERVISED LEARNING
+#### 3.1 Dataset
+The dataset we have taken here is KDD. The KDDCUP99 dataset is a widely used dataset in the field of cybersecurity, specifically designed for intrusion detection. The dataset contains a mix of normal and malicious network traffic, making it suitable for unsupervised learning tasks such as anomaly detection and clustering.
+
+#### 3.2 Problem Analysis
+The primary goal of unsupervised learning using the KDD_CUP99 dataset is anomaly detection and clustering within network data.
+
+#### 3.3 Visualization
+For visualizing the data, we have used many visualization techniques as here the correlation heatmap and boxplot are similar as mentioned in the supervised learning.
+
+#### 3.3.1 Log scale Distribution of attacks
+This type of visualization scale is used when there is a large amount of data. Here, the data is represented as values on the scale, which is proportional to the logarithm of the actual data values. The dataset has multiple orders of magnitude; hence, visualization of small differences becomes more visible.
+
+<img width="925" height="527" alt="logscale" src="https://github.com/user-attachments/assets/b8b0a1d9-5dc5-4967-bc32-9d4d5aa4959d" />
+
+#### 3.3.2 Correlation Heat Map
+A correlation heatmap reveals relationships between features in unsupervised learning of the KDDCUP dataset, aiding in dimensionality reduction and clustering. Visualizing feature correlations helps identify redundant or highly correlated features, guiding feature selection and improving model performance.
+
+<img width="1041" height="775" alt="correheatmap" src="https://github.com/user-attachments/assets/294950d8-290e-4029-9eca-138cec7305fd" />
+
+#### 3.4 Data preprocessing
+The dataset provided will not always be perfect, and there might be certain imperfections, like null values in the set, which can lead to inaccurate outputs. Data preprocessing helps increase the dataset's quality by cleaning and transforming the data suitable for analysis. We have included methods like Min-Max normalization, Univariate feature selection, and discretization.
+
+#### 3.4.1 Min-Max Normalization
+In this method, mathematical subtraction ensures that the data set values come under the specific range [0,1]. The calculation includes subtracting the minimum value from each data point and dividing by the range. That is, the difference between the maximum value and the minimum value is calculated.
+
+#### 3.4.2 Univariate feature selection
+Univariate feature selection focuses on assessing each feature's individual importance, independently of other features, to pick the most influential ones. It reduces dimensionality by choosing features that contribute significantly to the dataset's diversity. This process enhances the performance of clustering or anomaly detection tasks.
+
+#### 3.4.3 Discretization
+Discretization methods convert continuous data into categories, making it easier to examine and model. Techniques such as equal width or frequency binning divide continuous data into equal width or frequency intervals. These methods aid in clustering or anomaly detection tasks that work best with discrete data.
+
+#### 3.5 Model Training
+In unsupervised model training, a labeled dataset is not used, and it aims to identify patterns and features within the input data. Common techniques include clustering (k mean), PCA, and DBSCAN.
+
+#### 3.5.1 K-means
+In unsupervised learning, the KMeans model is trained on the KDDCUP dataset, which is partitioned into clusters. The goal of this model is to minimize the variance within each cluster. As a result, pattern recognition and anomaly detection tasks become more achievable.
+
+Here, k cluster centers are initiated randomly. Each data point is then assigned to the nearest cluster center. The cluster center is recalculated by taking the mean. These two steps are iterated till convergence. The below figure shows the k-mean clustering with Silhouette Score: 0.8646887101721973
+
+<img width="722" height="566" alt="kmeans" src="https://github.com/user-attachments/assets/9459ecf0-85cf-4406-99a1-d1d9c18fffe5" />
+
+#### 3.5.2 DBSCAN
+DBSCAN, an unsupervised learning method, clusters data points in the KDDCUP dataset based on density, enabling the identification of core samples and outliers. This model aids in anomaly detection tasks, where it helps identify data points that differ significantly from the norm, and pattern recognition tasks, where it helps identify groups of similar data points. The below figure shows the DBSCAN with Silhouette score of 0.7547064524743877.
+
+<img width="1104" height="709" alt="dbscan" src="https://github.com/user-attachments/assets/7cd39842-023c-4d3d-b503-3024a12a750d" />
+
+#### 3.6 Parameter Tuning
+Parameter tuning is a crucial part of our project. It is done to improve the training dataset and increase its efficiency. It helps to reduce underfitting and overfitting. Additionally, it helps to improve the performance.
+
+#### 3.6.1 Kmeans
+In unsupervised learning, training the K-Means parameters on the KDDCUP dataset aims to find the optimal values for parameters such as the number of clusters (k) and the initialization method. This optimization process is crucial for achieving accurate clustering and pattern recognition within the dataset.
+
+We could not finish the program using the initialization parameters because of the excessive loading and the number of cluster parameter we used:
+
+<img width="325" height="97" alt="kmeans1" src="https://github.com/user-attachments/assets/2e3a6775-90a0-45a8-8d07-682014c6402b" />
+
+Best Number of Clusters: 5
+Best Silhouette Score: 0.9005
+
+<img width="891" height="683" alt="kmeans1result" src="https://github.com/user-attachments/assets/e1c336c3-75e7-40fa-a2f3-b45f936d0c26" />
+
+#### 3.6.2 DBSCAN
+DBSCAN (Density-Based Spatial Clustering of Applications with Noise) algorithm for effective clustering and outlier detection is important. Two crucial parameters in DBSCAN are epsilon (ε), which defines the radius of the neighborhood for data points, and min_samples, which specifies the minimum number of points required to form a dense cluster. By fine-tuning these parameters, the DBSCAN algorithm can be adjusted to suit the characteristics of the KDDCUP dataset, leading to improved clustering outcomes and the accurate identification of outliers. From the given parameters to tune:
+
+<img width="340" height="62" alt="dbscan1" src="https://github.com/user-attachments/assets/7b1a7767-e1c4-43c7-b3ca-7054090444b6" />
+
+Best Silhouette Score: 0.8145487575350855
+Best eps: 2.5
+Best min_samples: 15
+
+<img width="953" height="612" alt="dbscan1result" src="https://github.com/user-attachments/assets/34e0259a-ce1f-418c-b4ed-0d17ddeadb23" />
+
+#### 3.7 Conclusion
+After training and optimizing parameters using the KDDCUP99 dataset, KMeans and DBSCAN proved effective in detecting anomalies. KMeans efficiently divides data into clusters, while DBSCAN precisely identifies outliers based on their density. These models provide valuable insights for network security and anomaly detection tasks.
