@@ -33,3 +33,57 @@ For data preprocessing, we have used the common techniques that can be applied:
 - Normalization - Common normalization techniques include Min-Max scaling or Z-score normalization. This ensures that features with larger scales do not dominate the learning process and ensures all features contribute equally to the learning process, improving model convergence and performance in supervised learning tasks.
 - Discretization - involves converting continuous variables into discrete intervals or bins. It simplifies complex data, reduces noise sensitivity, and enables categorical algorithms. 
 - Feature Selection - involves choosing a subset of relevant features from the original dataset. It reduces dimensionality, improves model performance, and mitigates overfitting.
+
+#### 2.5 Model Training
+Model training in supervised learning involves using labeled data to train a predictive model. It optimizes model parameters to minimize the difference between predicted and actual labels, enabling accurate predictions on unseen data. We use a Decision Tree, Support Vector Machine, and neural networks for model training.
+
+#### 2.5.1 Decision Tree
+A decision tree is a supervised learning algorithm for classification and regression tasks. In model training, decision trees recursively split the dataset into subsets based on feature values, aiming to maximize information gain or minimize impurity. 
+
+<img width="543" height="493" alt="decesiontree" src="https://github.com/user-attachments/assets/dd9cc7ea-7e61-46d0-95e7-2ccf0bf94fc0" />
+
+#### 2.5.2 Random Forest
+Random Forest is an ensemble learning method for classification and regression tasks in supervised machine learning. It is a popular choice for classification problems, including intrusion detection, as it often produces robust and accurate models.
+
+<img width="551" height="495" alt="randomforest" src="https://github.com/user-attachments/assets/0a79470b-f085-4939-8466-b39a9b05a915" />
+
+#### 2.5.3 Support Vector Machine
+An SVM (Support Vector Machine) model is trained using the UNSW_NB15 dataset. This dataset consists of network traffic data. The goal is to classify the data into two categories: normal and attack. This classification helps detect intrusions and analyze the security of the network. The SVM model can accurately identify and distinguish attacks from normal network traffic, enhancing network security.
+
+<img width="757" height="390" alt="supportvectormachine" src="https://github.com/user-attachments/assets/0e07b55e-68aa-455f-bf5a-0da82efeff75" />
+
+Due to the high loading time for parameter tuning, we reduced the number of rows to 50000 in model training, too.
+
+#### 2.6 Parameter Tuning
+Parameter tuning, also known as hyperparameter tuning, is a crucial step to optimize the performance of machine learning models. Parameter tuning is implemented in our dataset to improve the performance of the dataset and thereby enhance the efficiency and accuracy of the output data.
+
+#### 2.6.1 Decision Tree
+In decision tree models, parameter tuning involves adjusting specific parameters to improve model performance and accuracy in classification tasks. These parameters include the depth of the tree, the minimum number of samples required for a split, and the criterion used for selecting the best split. By carefully adjusting these parameters, optimizing the model's performance and ensuring its effectiveness in classifying data points correctly is possible.
+Parameters we used: 
+
+<img width="336" height="136" alt="decesiontree1" src="https://github.com/user-attachments/assets/d08cd6c7-82da-45e3-9d21-78ae7ab57189" />
+
+Results: 
+
+<img width="502" height="414" alt="decesuontree1result" src="https://github.com/user-attachments/assets/052b2119-cf0a-49e4-9f45-95dce4ae5f6a" />
+
+#### 2.6.2 Random Forest Classifier
+In Random Forest Classifier, parameter tuning is crucial in refining the model's performance. It involves adjusting certain parameters, such as the number n estimators, maximum tree depth, and minimum samples required for a split, to achieve optimal results. The classifier can enhance its accuracy and robustness in classification tasks by carefully optimizing these parameters.
+
+<img width="421" height="146" alt="randomforest1" src="https://github.com/user-attachments/assets/8a71e48e-3eb4-4d00-95bb-5317a2927b91" />
+
+Results:
+
+<img width="535" height="501" alt="randomforest1results" src="https://github.com/user-attachments/assets/69644076-9735-4beb-b80c-c2efde1e590c" />
+
+#### 2.6.3 Support Vector Machine
+Optimizing the SVM parameters for enhanced classification in supervised learning using the UNSW_NB15 dataset entails adjusting parameters like the kernel type, regularization factor (C), and kernel coefficient (gamma). 
+
+<img width="353" height="127" alt="supportvector1" src="https://github.com/user-attachments/assets/15c6fee0-7699-438d-a378-091af3633824" />
+
+Results:
+
+<img width="695" height="407" alt="supportvector1results" src="https://github.com/user-attachments/assets/b58f3a7d-5b11-4309-b30c-976c1ec33b5c" />
+
+#### 2.7 Conclusions
+After extensive training and adjustment of parameters using the UNSW_NB15 dataset, three machine learning algorithms—Decision Tree, Random Forest, and SVM have shown significant promise in detecting network intrusions. Among them, SVM, with its carefully tuned parameters, achieved the highest accuracy. Random Forest came in second, while Decision Tree, with its straightforward interpretability, still delivered satisfactory results.
