@@ -8,13 +8,13 @@ Data mining is a process that involves machine learning, information mining, pat
 There are two types of machine learning algorithms, and they are both implemented in our project. They are supervised learning and unsupervised learning. Supervised learning involves training the model on a labeled dataset. The algorithm is set in such a way that it maps the input data to the corresponding output data. The main goal of this algorithm is to make accurate predictions on unseen data. Some of the implementations of supervised learning include image classification, speech recognition, handwriting recognition, and medical diagnosis. Unsupervised data deals with unlabeled data, meaning no predefined target labels. Clustering, anomaly detection, and dimensionality reduction are some tasks under unsupervised learning. Unsupervised learning is more subjective as it is unsure about the actual output that it takes the output of the trained model as it is. However, supervised learning is less subjective.
 
 ## 2. Task 1: SUPERVISED LEARNING
-#### 2.1 Dataset
+### 2.1 Dataset
 The dataset we have taken here is UNSW_NB15. This set includes a standard set of raw network packets that should be trained and analyzed. UNSW_NB15 is a widely used cybersecurity dataset containing network traffic data, and the problem is building a robust intrusion detection model.
 
-#### 2.2 Problem analysis
+### 2.2 Problem analysis
 The goal is to develop a supervised learning model using the UNSW_NB15 dataset to effectively classify network traffic into categories, such as normal or malicious, based on relevant features.
 
-#### 2.3 Visualization
+### 2.3 Visualization
 Visualization is implemented to understand the data better and to diagrammatically represent the data and its relationships to understand its patterns and gain information or to detect any anomalies. We have used four techniques of visualization here.
 
 #### 2.3.1 Correlation HeatMap
@@ -27,14 +27,14 @@ The binary classification visualization in supervised learning with the UNSW_NB1
 
 <img width="657" height="289" alt="binary-multiclass" src="https://github.com/user-attachments/assets/9759c51a-0a74-4e26-a36a-685078e1591b" />
 
-#### 2.4 Data preprocessing
+### 2.4 Data preprocessing
 Data preprocessing in supervised learning involves preparing raw data for modelling by handling missing values, encoding categorical variables, scaling numerical features, and splitting the data into training and testing sets. It ensures the data is clean, structured, and suitable for training predictive models to achieve accurate classification or regression results.
 For data preprocessing, we have used the common techniques that can be applied:
 - Normalization - Common normalization techniques include Min-Max scaling or Z-score normalization. This ensures that features with larger scales do not dominate the learning process and ensures all features contribute equally to the learning process, improving model convergence and performance in supervised learning tasks.
 - Discretization - involves converting continuous variables into discrete intervals or bins. It simplifies complex data, reduces noise sensitivity, and enables categorical algorithms. 
 - Feature Selection - involves choosing a subset of relevant features from the original dataset. It reduces dimensionality, improves model performance, and mitigates overfitting.
 
-#### 2.5 Model Training
+### 2.5 Model Training
 Model training in supervised learning involves using labeled data to train a predictive model. It optimizes model parameters to minimize the difference between predicted and actual labels, enabling accurate predictions on unseen data. We use a Decision Tree, Support Vector Machine, and neural networks for model training.
 
 #### 2.5.1 Decision Tree
@@ -54,7 +54,7 @@ An SVM (Support Vector Machine) model is trained using the UNSW_NB15 dataset. Th
 
 Due to the high loading time for parameter tuning, we reduced the number of rows to 50000 in model training, too.
 
-#### 2.6 Parameter Tuning
+### 2.6 Parameter Tuning
 Parameter tuning, also known as hyperparameter tuning, is a crucial step to optimize the performance of machine learning models. Parameter tuning is implemented in our dataset to improve the performance of the dataset and thereby enhance the efficiency and accuracy of the output data.
 
 #### 2.6.1 Decision Tree
@@ -85,17 +85,17 @@ Results:
 
 <img width="695" height="407" alt="supportvector1results" src="https://github.com/user-attachments/assets/b58f3a7d-5b11-4309-b30c-976c1ec33b5c" />
 
-#### 2.7 Conclusion
+### 2.7 Conclusion
 After extensive training and adjustment of parameters using the UNSW_NB15 dataset, three machine learning algorithms—Decision Tree, Random Forest, and SVM have shown significant promise in detecting network intrusions. Among them, SVM, with its carefully tuned parameters, achieved the highest accuracy. Random Forest came in second, while Decision Tree, with its straightforward interpretability, still delivered satisfactory results.
 
 ## 3. Task 2: UNSUPERVISED LEARNING
-#### 3.1 Dataset
+### 3.1 Dataset
 The dataset we have taken here is KDD. The KDDCUP99 dataset is a widely used dataset in the field of cybersecurity, specifically designed for intrusion detection. The dataset contains a mix of normal and malicious network traffic, making it suitable for unsupervised learning tasks such as anomaly detection and clustering.
 
-#### 3.2 Problem Analysis
+### 3.2 Problem Analysis
 The primary goal of unsupervised learning using the KDD_CUP99 dataset is anomaly detection and clustering within network data.
 
-#### 3.3 Visualization
+### 3.3 Visualization
 For visualizing the data, we have used many visualization techniques as here the correlation heatmap and boxplot are similar as mentioned in the supervised learning.
 
 #### 3.3.1 Log scale Distribution of attacks
@@ -108,7 +108,7 @@ A correlation heatmap reveals relationships between features in unsupervised lea
 
 <img width="1041" height="775" alt="correheatmap" src="https://github.com/user-attachments/assets/294950d8-290e-4029-9eca-138cec7305fd" />
 
-#### 3.4 Data preprocessing
+### 3.4 Data preprocessing
 The dataset provided will not always be perfect, and there might be certain imperfections, like null values in the set, which can lead to inaccurate outputs. Data preprocessing helps increase the dataset's quality by cleaning and transforming the data suitable for analysis. We have included methods like Min-Max normalization, Univariate feature selection, and discretization.
 
 #### 3.4.1 Min-Max Normalization
@@ -135,7 +135,7 @@ DBSCAN, an unsupervised learning method, clusters data points in the KDDCUP data
 
 <img width="1104" height="709" alt="dbscan" src="https://github.com/user-attachments/assets/7cd39842-023c-4d3d-b503-3024a12a750d" />
 
-#### 3.6 Parameter Tuning
+### 3.6 Parameter Tuning
 Parameter tuning is a crucial part of our project. It is done to improve the training dataset and increase its efficiency. It helps to reduce underfitting and overfitting. Additionally, it helps to improve the performance.
 
 #### 3.6.1 Kmeans
@@ -145,7 +145,7 @@ We could not finish the program using the initialization parameters because of t
 
 <img width="325" height="97" alt="kmeans1" src="https://github.com/user-attachments/assets/2e3a6775-90a0-45a8-8d07-682014c6402b" />
 
-Best Number of Clusters: 5
+Best Number of Clusters: 5 <br/>
 Best Silhouette Score: 0.9005
 
 <img width="891" height="683" alt="kmeans1result" src="https://github.com/user-attachments/assets/e1c336c3-75e7-40fa-a2f3-b45f936d0c26" />
@@ -161,5 +161,5 @@ Best min_samples: 15
 
 <img width="953" height="612" alt="dbscan1result" src="https://github.com/user-attachments/assets/34e0259a-ce1f-418c-b4ed-0d17ddeadb23" />
 
-#### 3.7 Conclusion
+### 3.7 Conclusion
 After training and optimizing parameters using the KDDCUP99 dataset, KMeans and DBSCAN proved effective in detecting anomalies. KMeans efficiently divides data into clusters, while DBSCAN precisely identifies outliers based on their density. These models provide valuable insights for network security and anomaly detection tasks.
